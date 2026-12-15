@@ -1,528 +1,677 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 
 <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Heymanth Kumar S K | Web Designer & WordPress Developer</title>
+    <meta name="theme-color" content="#070b14">
+    <meta property="og:title" content="Heymanth Kumar S K | Web Designer &amp; WordPress Developer">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Portfolio of Heymanth Kumar S K, Web Designer and WordPress Developer.">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/logo/hk_logo_favicon.png">
+    <link rel="apple-touch-icon" href="images/logo/hk_logo_favicon.png">
+    <meta name="description" content="Portfolio of Heymanth Kumar S K, Web Designer and WordPress Developer.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
         rel="stylesheet">
 
-    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.3.0/uicons-brands/css/uicons-brands.css'>
-    <link rel='stylesheet'
-        href='https://cdn-uicons.flaticon.com/2.3.0/uicons-regular-rounded/css/uicons-regular-rounded.css'>
-    <link rel='stylesheet'
-        href='https://cdn-uicons.flaticon.com/2.3.0/uicons-regular-straight/css/uicons-regular-straight.css'>
-    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/2.3.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
-        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-
-
-
-
-    <link rel="icon" type="image/png" href="images/fav1.png">
-
-    <title>Portfolio</title>
-
+    <link rel="stylesheet" href="style.css">
+    <script>
+        try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t } catch (e) { }
+        (function () {
+            var n = new Date(), m = n.getMonth(), d = n.getDate();
+            // Show only Dec 1 to Jan 6
+            if (!(m === 11 || (m === 0 && d <= 6))) document.documentElement.classList.add("no-xmas");
+        })();
+    </script>
 </head>
 
 <body>
+    <!-- ===== CHRISTMAS OVERLAY ===== -->
+    <canvas id="snow" aria-hidden="true"></canvas>
 
-    <!-- -----------------------------------------------------------Banner Section------------------------------------------------------------- -->
+    <div class="xmas-banner" role="status" aria-live="polite">
+        <span class="xmas-banner__text">🎄 Happy Holidays &amp; Merry Christmas! 🎅</span>
+        <button class="xmas-banner__close" aria-label="Dismiss holiday greeting" title="Dismiss">&times;</button>
+    </div>
 
-    <section class="banner" id="home">
-        <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500" class="container bannercont">
-            <div class="bannername">
-                <h2 class="banneriam">- I'M</h2>
-                <h2 class="name">HEYMANTH KUMAR</h2>
-            </div>
-            <div class="bnrrole">
-                <span>&nbsp;
-                    <span id="element" class="bannerrole"></span>
+    <a class="skip" href="#work">Skip to content</a>
+    <div id="progress" aria-hidden="true"></div>
+    <img id="cursor" src="images/cursor4.png" alt="" aria-hidden="true">
 
+    <section class="hero" id="top">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="xmas-lights" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <div class="wrap">
+            <p class="eyebrow">Hello, I'm Heymanth Kumar S K</p>
+            <h1>I'm a <span class="slider" aria-live="polite">
+                    <span class="track">
+                        <span>Web Designer</span>
+                        <span>Web Developer</span>
+                        <span>WordPress Developer</span>
+                        <span>Frontend Developer</span>
+                        <span>Shopify Developer</span>
+
+                    </span>
                 </span>
+            </h1>
+            <p class="lead">I design and develop modern, responsive websites that combine clean visuals, seamless
+                functionality and performance. From business websites to e-commerce platforms, I help turn ideas into
+                effective digital experiences.</p>
+            <div class="btns">
+                <a href="#work" class="btn primary">View My Work</a>
+                <!-- <a href="#contact" class="btn ghost">Get In Touch</a> -->
+                <a href="#contact" class="btn ghost" data-open-contact>Get In Touch</a>
             </div>
-            <div>
-                <p>My mission is to design and develop a website
-                    that you and your audience love.</p>
-            </div>
-            <div class="button-main">
-                <div class="button" id="button1">
-                    <button onclick="window.location.href = 'https://wa.me/9847236569';">
-                        Chat Now <i class="fi fi-brands-whatsapp"></i>
-                    </button>
-                </div>
-                <div class="button">
-                    <button onclick="window.location.href = '#portfolio'"><span>View Portfolio</span><i
-                            class="fi fi-rr-arrow-small-right"></i></button>
-                </div>
-            </div>
-
-            <!-- <div class="button_whatsapp">-
-                <button>Chat on Whatsapp
-                    <div><img src="images/arrow.png" alt=""></div>
-                </button>
-            </div> -->
-
-
-            <!-- <div>
-                <img src="images/bannerimg.png" alt="bannerimage">
-            </div> -->
         </div>
     </section>
 
-    <!-- -----------------------------------------------------------Header Section------------------------------------------------------------- -->
-
-    <header class="header-sec" id="navbar">
-        <div class="container">
-            <nav class="navbar">
-                <a class="head nav-link" href="#home">
-                    <div>Home</div>
+    <header class="nav-wrap">
+        <nav class="nav" aria-label="Main">
+            <!-- <a href="#top" class="logo">Heymanth<span>.</span></a> -->
+            <a href="#top" class="logo" aria-label="Heymanth Kumar S K - Home">
+                <img class="logo-dark" src="images/logo/hk_logo_dark.svg" alt="Heymanth logo" width="140" height="36">
+                <img class="logo-light" src="images/logo/hk_logo_light.svg" alt="" aria-hidden="true" width="140"
+                    height="36">
+            </a>
+            <ul id="menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mob-only"><a href="images/resume/Heymanth-Resume.pdf" download>Download Resume</a></li>
+            </ul>
+            <div class="actions">
+                <button id="theme" class="icon-btn" aria-label="Toggle light and dark theme">
+                    <i class="moon ti ti-sun" aria-hidden="true"></i>
+                    <i class="sun ti ti-moon" aria-hidden="true"></i>
+                </button>
+                <a href="images/resume/Heymanth-Resume.pdf" download class="btn primary sm">
+                    <i class="ico ti ti-download" aria-hidden="true"></i><span>Resume</span>
                 </a>
-                <div class="nav-divider"></div>
-                <a class="head nav-link" href="#about">
-                    <div>About Me</div>
-                </a>
-                <div class="nav-divider"></div>
-                <a class="head nav-link" href="#portfolio">
-                    <div>Portfolio</div>
-                </a>
-                <div class="nav-divider"></div>
-                <a class="head nav-link" href="#contact">
-                    <div>Contact</div>
-                </a>
-            </nav>
-        </div>
+                <button id="burger" class="icon-btn burger" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="menu"><span></span><span></span></button>
+            </div>
+        </nav>
     </header>
 
-    <!-- -----------------------------------------------------------About Section------------------------------------------------------------- -->
+    <main>
 
-    <section class="about" id="about">
-        <div data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500" class="container">
-            <div class="heading">
-                <h1 class="top-text">RESUME</h1>
-                <h2 class="bottom-text">ABOUT ME</h2>
-            </div>
+        <section id="work" class="section">
+            <div class="wrap">
+                <p class="eyebrow">Selected Projects</p>
+                <h2>Work I'm proud of</h2>
 
-            <div class="info">
-                <h3 class="info-title">PERSONAL INFO</h3>
-                <p>Transforms ideas into captivating web experiences. Crafts user-friendly interfaces that blend beauty
-                    with cutting-edge functionality. Expertise in UI/UX design, front-end development, and WordPress
-                    development, ensuring your web presence thrives in the ever-evolving digital landscape.</p>
-            </div>
-
-
-            <div class="row justify-content-around info-cards">
-                <div class="col-lg-4 col 12  card">
-                    <p>Name : <span>HEYMANTH KUMAR S K</span></p>
-                </div>
-                <div class="col-lg-4 col 12 card">
-                    <p>Last Position : <span>WEB DESIGN INTERN</span></p>
-                </div>
-            </div>
-            <div class="row justify-content-around info-cards">
-                <div class="col-lg-4 col 12  card">
-                    <p>Phone : <span>+91 9847236569</span></p>
-                </div>
-                <div class="col-lg-4 col 12  card">
-                    <p>Email : <span>heymanthkumarsk@gmail.com</span></p>
-                </div>
-            </div>
-            <div class="button">
-                <button onclick="window.location.href = 'images/resume.pdf'"><span>Download CV</span><i
-                        class="fi fi-rr-download"></i></button>
-            </div>
-
-            <div class="info">
-                <h3 class="info-title">MY SKILLS</h3>
-            </div>
-
-            <div class="skill">
-                <div class="row justify-content-center main">
-                    <div class="progress1">
-                        <i class="fi fi-brands-figma" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-photoshop" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-illustrator" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-wordpress" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-js" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-html5" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-css3-alt" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-shopify" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fi fi-brands-bootstrap" data-aos="zoom-in" data-aos-duration="2000"></i>
-                        <i class="fa-brands fa-react" data-aos="zoom-in" data-aos-duration="2x000"></i>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- -----------------------------------------------------------Sec Banner Section------------------------------------------------------------- -->
-
-    <section class="hireme">
-        <div class="card text-center">
-            <div class="card-body">
-                <h5 class="card-title">Bring your Web <p class="head">&nbsp Ideas to Life.</p>
-                </h5>
-                <p class="card-text"><!--I design and develop user-friendly and engaging websites. !-->Let's Work
-                    together to create something amazing.</p>
-                <div class="button">
-                    <button onclick="window.location.href = '#contact';"><span>HIRE ME</span><i
-                            class="fi fi-rr-handshake"></i></button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- -----------------------------------------------------------Portfolio Section------------------------------------------------------------- -->
-
-    <section class="portfolio" id="portfolio">
-        <div class="container" data-aos="fade-up" data-aos-anchor-placement="top-bottom" data-aos-duration="1500">
-            <div class="heading">
-                <h1 class="top-text">PROJECTS</h1>
-                <h2 class="bottom-text">MY PORTFOLIO</h2>
-            </div>
-
-            <div class="tab">
-                <button class="tablinks" onclick="openTab(event, 'All')" id="defaultOpen">All</button>
-                <button class="tablinks" onclick="openTab(event, 'WebDevelopment')">Web Development</button>
-                <button class="tablinks" onclick="openTab(event, 'WordPress')">WordPress</button>
-                <button class="tablinks" onclick="openTab(event, 'UIUX')">UI/UX</button>
-            </div>
-
-            <div id="All" class="tabcontent">
-                <!-- Images for All category -->
-                <div class="row ">
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/Paw_Patrol/"> <img src="images/paw_patrol_mkp.png"
-                                alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/lux/"> <img src="images/lux_mkp.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/netflix_clone/"> <img src="images/netflix_mkp.png"
-                                alt=""></a>
-                    </div>
-
-
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://my-websites.cloud/malabarrestaurant/"> <img src="images/malabarrest_mkp.png"
-                                alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://my-websites.cloud/laced/"> <img src="images/laced_mkp.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a
-                            href="https://www.figma.com/proto/ZnfVewFEPxnVgwxAlywlvI/works?page-id=0%3A1&node-id=65-373&viewport=-1717%2C1461%2C0.06&t=KsbMs3m8cLveOGIg-1&scaling=scale-down-width&starting-point-node-id=65%3A373">
-                            <img src="images/skillcraft_mkp.png" alt=""></a>
-                    </div>
+                <div class="filters" role="group" aria-label="Filter projects">
+                    <button class="chip active" data-f="all">All</button>
+                    <button class="chip" data-f="wordpress">WordPress</button>
+                    <button class="chip" data-f="ecommerce">E-commerce</button>
+                    <button class="chip" data-f="custom">Custom Code</button>
+                    <button class="chip" data-f="shopify">Shopify</button>
                 </div>
 
-                <!-- <div class="div_row">
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                </div>
+                <div class="grid" id="grid">
 
-                <div class="div_row">
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-
-                </div>
- -->
-
-            </div>
-
-            <div id="WebDevelopment" class="tabcontent">
-                <div class="div_row ">
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/lux/"> <img src="images/lux_mkp.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/netflix_clone/"> <img src="images/netflix_mkp.png"
-                                alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://heymanthhk.github.io/Paw_Patrol/"> <img src="images/paw_patrol_mkp.png"
-                                alt=""></a>
-                    </div>
-
-                </div>
-                <!-- <div class="div_row">
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                </div>
-
-                <div class="div_row">
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                </div> -->
-            </div>
-
-            <div id="UIUX" class="tabcontent">
-                <div class="div_row ">
-                    <div class="div_cont col-lg-4 ">
-                        <a
-                            href="https://www.figma.com/proto/ZnfVewFEPxnVgwxAlywlvI/works?page-id=0%3A1&node-id=65-373&viewport=-1717%2C1461%2C0.06&t=KsbMs3m8cLveOGIg-1&scaling=scale-down-width&starting-point-node-id=65%3A373">
-                            <img src="images/skillcraft_mkp.png" alt=""></a>
-                    </div>
-                    <!-- <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div> -->
-
-                </div>
-                <!-- <div class="div_row">
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div>
-                </div> -->
-            </div>
-
-            <div id="WordPress" class="tabcontent">
-                <div class="div_row ">
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://my-websites.cloud/malabarrestaurant/"> <img src="images/malabarrest_mkp.png"
-                                alt=""></a>
-                    </div>
-                    <div class="div_cont col-lg-4 ">
-                        <a href="https://my-websites.cloud/laced/"> <img src="images/laced_mkp.png" alt=""></a>
-                    </div>
-                    <!-- <div class="div_cont col-lg-4 ">
-                        <a href=""> <img src="images/mk1.png" alt=""></a>
-                    </div> -->
-
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    <!-- -----------------------------------------------------------Contact Section------------------------------------------------------------- -->
-
-    <section class="contact" id="contact">
-        <div class="container">
-            <div class="heading">
-                <h1 class="top-text">CONTACT</h1>
-                <h2 class="bottom-text">GET IN TOUCH</h2>
-            </div>
-            <div class="row contact-main">
-                <div class="col-lg-6 col-12 contact-content" data-aos="zoom-in-up" data-aos-duration="1500">
-                    <div class="contact-content-div">
-                        <h3 class="info-title">Have a Project in Mind ?</h3>
-                        <p>Feel free to get in touch with me. Iam always open to discussing new projects ,
-                            creative ideas or opportunities to be part of your visions. </p>
-                    </div>
-
-                    <div class="contact-card">
-                        <div class="contact-card-img"> <i class="fi fi-br-at"></i></div>
-                        <div class="contact-card-content">
-                            <p>MAIL ME</p>
-                            <p class="card-head"><a
-                                    href="mailto:heymanthkumarsk@gmail.com">heymanthkumarsk@gmail.com</a></p>
+                    <!-- CARD 1: Zyonz -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/zyonz-home.png" alt="Zyonz website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Home Automation</span>
+                            <h3>Zyonz</h3>
+                            <p>Website showcasing smart home automation, security systems, home cinema and integrated
+                                technology solutions.</p>
+                            <p class="tech">Custom Code · Website Development</p>
+                            <a href="https://zyonz.ae/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Zyonz website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
                         </div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-card-img"><i class="fi fi-rr-phone-call"></i></div>
-                        <div class="contact-card-content">
-                            <p>CALL ME</p>
-                            <p class="card-head"><a href="tel:9847236569">+91 9847236569</a></p>
-                        </div>
-                    </div>
-                    <div class="social-icon">
-                        <a href="https://www.linkedin.com/in/heymanthk/"><i class="fi fi-brands-linkedin"></i></a>
-                        <!-- <a href=""><i class="fi fi-brands-behance"></i></a> -->
-                        <a href="https://github.com/heymanthhk"><i class="fi fi-brands-github"></i></a>
-                        <a href="https://wa.me/9847236569"><i class="fi fi-brands-whatsapp"></i></a>
-                    </div>
+                    </article>
 
+                    <!-- CARD 2: Caratree Diamonds -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/caratree-home.png"
+                            alt="Caratree Diamonds website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Jewellery Website</span>
+                            <h3>Caratree Diamonds</h3>
+                            <p>A refined website showcasing diamond jewellery collections, craftsmanship and
+                                brand identity.</p>
+                            <p class="tech">Custom Code · Website Development</p>
+                            <a href="https://caratreediamonds.com/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="View Caratree Diamonds website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 3: OLIVINE Realty -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/olivine-home.png"
+                            alt="OLIVINE Realty website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Real Estate</span>
+                            <h3>OLIVINE Realty</h3>
+                            <p>A real estate website experience featuring property listings, search filters and premium
+                                property presentations.</p>
+                            <p class="tech">WordPress · Real Estate Website</p>
+                            <a href="https://olivinerealty.ae/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View OLIVINE Realty website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 4: Journey Meister -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/journey-meister-home.png"
+                            alt="Journey Meister website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Travel & Tourism</span>
+                            <h3>Journey Meister</h3>
+                            <p>A travel platform presenting holiday packages, visa services, travel destinations and
+                                booking information.</p>
+                            <p class="tech">Custom Code · Travel Platform</p>
+                            <a href="https://www.journeymeister.com/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Journey Meister website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 5: AMC Motors -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/amc-home.png" alt="AMC Motors website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Automotive</span>
+                            <h3>AMC Motors</h3>
+                            <p>A commercial vehicle website showcasing automotive brands, vehicle models, company
+                                services and enquiries.</p>
+                            <p class="tech">WordPress · Elementor Pro</p>
+                            <a href="https://www.amcmotorstrading.com/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="View AMC Motors website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 6: Kannankandy -->
+                    <article class="card" data-cat="wordpress ecommerce">
+                        <img loading="lazy" src="images/sites-home/kannankandy-home.png"
+                            alt="Kannankandy website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Electronics E-commerce</span>
+                            <h3>Kannankandy</h3>
+                            <p>An online shopping experience featuring home appliances, electronics, product categories
+                                and shopping options.</p>
+                            <p class="tech">WordPress · E-commerce</p>
+                            <a href="https://kannankandy.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View Kannankandy website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 7: Ayur Paduka -->
+                    <article class="card" data-cat="wordpress ecommerce">
+                        <img loading="lazy" src="images/sites-home/ayurpaduka-home.png"
+                            alt="Ayur Paduka website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Footwear E-commerce</span>
+                            <h3>Ayur Paduka</h3>
+                            <p>An e-commerce website for Ayurvedic footwear, featuring product collections and an easy
+                                shopping experience.</p>
+                            <p class="tech">WordPress · WooCommerce</p>
+                            <a href="https://susruthaayurveda.in/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="View Ayur Paduka website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 8: YOT Cases -->
+                    <article class="card" data-cat="shopify ecommerce">
+                        <img loading="lazy" src="images/sites-home/yot-cases-home.png"
+                            alt="YOT Cases website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">E-commerce</span>
+                            <h3>YOT Cases</h3>
+                            <p>A modern Shopify storefront for iPhone cases and accessories, featuring product
+                                collections and mobile-friendly shopping.</p>
+                            <p class="tech">Shopify · Figma</p>
+                            <a href="https://yotmade.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View YOT Cases website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 9: Monarda Resort -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/monarda-home.png"
+                            alt="Monarda Resort website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Hospitality Website</span>
+                            <h3>Monarda Resort</h3>
+                            <p>A resort website highlighting accommodation, amenities, recreational facilities
+                                and guest experiences.</p>
+                            <p class="tech">Custom Code · Hospitality Website</p>
+                            <a href="https://monardaresorts.com/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="View Monarda Resort website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 10: Radio Suno -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/radiosuno-home.png"
+                            alt="Radio Suno website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Radio & Media</span>
+                            <h3>Radio Suno</h3>
+                            <p>A radio station website featuring shows, podcasts, events, listener engagement and media
+                                content.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://suno.qa/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View Radio Suno website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 11: Radio Olive -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/radioolive-home.png"
+                            alt="Radio Olive website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Radio & Media</span>
+                            <h3>Radio Olive</h3>
+                            <p>A radio station website presenting programmes, podcasts, campaigns, events and audience
+                                engagement content.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://olive.qa/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View Radio Olive website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 12: Voice Cast -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/voicecast-home.png"
+                            alt="Voice Cast website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Podcast & Media Platform</span>
+                            <h3>Voice Cast</h3>
+                            <p>A podcast platform showcasing audio content, featured conversations, interviews and
+                                diverse voices.</p>
+                            <p class="tech">HTML · CSS · JavaScript</p>
+                            <a href="https://voicecast.me/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Voice Cast website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 13: Mobtrac -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/mobtrac-home.png" alt="Mobtrac website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Fleet Management</span>
+                            <h3>Mobtrac</h3>
+                            <p>A business website presenting fleet management, vehicle tracking, route planning and
+                                fleet monitoring solutions.</p>
+                            <p class="tech">WordPress · Elementor Pro</p>
+                            <a href="https://mobtrac.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Mobtrac website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 14: Powerline -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/poweline-home.png"
+                            alt="Powerline Solutions website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Industrial & Corporate</span>
+                            <h3>Powerline Solutions</h3>
+                            <p>A corporate website showcasing industrial products, business solutions, international
+                                brands and company services.</p>
+                            <p class="tech">HTML · CSS · JavaScript</p>
+                            <a href="https://powerlinesolutions.qa/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Powerline Solutions website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 15: Grupexar -->
+                    <article class="card" data-cat="custom">
+                        <img loading="lazy" src="images/sites-home/grupexar-home.png" alt="Grupexar website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Corporate Website</span>
+                            <h3>Grupexar</h3>
+                            <p>A corporate digital presence presenting diverse business divisions, technology services
+                                and organisational initiatives.</p>
+                            <p class="tech">Custom Code · Website Development</p>
+                            <a href="https://grupexar.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Grupexar website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 16: Wisdom IT -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/wisdom-home.png" alt="Wisdom IT website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">IT Services</span>
+                            <h3>Wisdom IT</h3>
+                            <p>A website for an IT services business, presenting its digital solutions, services
+                                and business offerings.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://wisdomituae.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="View Wisdom IT website">
+                                <span>View website</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 17: Ameer Portfolio -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/ameer-portfolio-home.png"
+                            alt="Ameer portfolio website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Personal Portfolio</span>
+                            <h3>Ameer Portfolio</h3>
+                            <p>A personal portfolio website designed to present professional work, skills, experience
+                                and achievements.</p>
+                            <p class="tech">WordPress · Portfolio Development</p>
+                            <a href="https://ameeralipv.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Ameer portfolio">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 18: BIDS -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/bids-home.png" alt="BIDS website screenshot"
+                            width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Education & Business</span>
+                            <h3>BIDS</h3>
+                            <p>A business website presenting educational services, trading-related information and
+                                professional offerings.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://bidsedu.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit BIDS website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 19: HealthyDiet -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/healthydiet-home.png"
+                            alt="HealthyDiet website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Food & Nutrition</span>
+                            <h3>HealthyDiet</h3>
+                            <p>A food and nutrition website showcasing healthy meals, meal plans, menu options and
+                                dietary programmes.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://healthydietqa.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit HealthyDiet website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 20: Thinking Hats -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/thinkinghats-home.png"
+                            alt="Thinking Hats website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Architecture & Landscape</span>
+                            <h3>Thinking Hats</h3>
+                            <p>A studio website presenting landscape architecture projects, design practice, team
+                                profiles and creative work.</p>
+                            <p class="tech">WordPress · Website Development</p>
+                            <a href="https://thinkinghatslandscape.com/" class="visit" target="_blank"
+                                rel="noopener noreferrer" aria-label="Visit Thinking Hats website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- CARD 21: Spacialwire -->
+                    <article class="card" data-cat="wordpress">
+                        <img loading="lazy" src="images/sites-home/spacialwire-home.png"
+                            alt="Spacialwire website screenshot" width="1100" height="680">
+                        <div class="body">
+                            <span class="tag">Technology & Media</span>
+                            <h3>Spacialwire</h3>
+                            <p>A digital media website featuring articles, videos and updates across technology,
+                                gadgets, lifestyle and automotive topics.</p>
+                            <p class="tech">WordPress · Content Management</p>
+                            <a href="https://spacialwire.com/" class="visit" target="_blank" rel="noopener noreferrer"
+                                aria-label="Visit Spacialwire website">
+                                <span>Visit live site</span><i class="ico ti ti-arrow-up-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
 
                 </div>
-                <div class="col-lg-6 col-12 contact-form" data-aos="zoom-in-up" data-aos-duration="1500">
-                    <form action="" method="POST">
-                        <!-- <div class="grid"> -->
-                        <!-- <div class="col-6_sm-12 padded"> -->
-                        <div>
-                            <input type="text" name="name" id="name" placeholder="Name">
 
-                            <input type="email" name="email" id="email" placeholder="Email">
-
-                            <input type="tel" name="phone" id="phone" placeholder="+(Country Code) Phone Number">
-
-                            <textarea name="message" id="message" rows="4" placeholder="Message"></textarea>
-
-                            <div class="button">
-                                <button><span>Send Message</span><i class="fi fi-rs-paper-plane"></i></button>
-                            </div>
-
-
-                        </div>
+                <div class="more">
+                    <button id="more" class="btn ghost" aria-expanded="false">View All Works</button>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
 
-    <!-- -----------------------------------------------------------Footer Section------------------------------------------------------------- -->
-
-
-    <footer>
-        <div class="main">
-            <div class="top">
-                <a href="#"><i class="fi fi-rr-angle-double-small-up"></i></a>
+        <section id="about" class="section alt">
+            <div class="wrap two">
+                <div class="reveal">
+                    <p class="eyebrow">ABOUT ME</p>
+                    <h2>Building Digital Experiences Through Design & Development</h2>
+                </div>
+                <div class="reveal">
+                    <p>I'm a Web Designer and Developer with 2+ years of professional experience creating and
+                        maintaining websites for businesses across different industries.</p>
+                    <p>My experience spans WordPress, WooCommerce, Shopify and custom HTML, CSS and JavaScript
+                        development. I work with design layouts, transform ideas into functional websites, and ensure
+                        that every project delivers a consistent experience across devices.</p>
+                    <p>Beyond development, I work closely with clients to understand requirements, present progress,
+                        implement feedback and support projects from development through launch and maintenance.</p>
+                    <div class="stats">
+                        <div><strong>2+</strong><span>Years of Experience</span></div>
+                        <div><strong>20+</strong><span>Website Projects</span></div>
+                        <div><strong>17+</strong><span>WordPress Websites</span></div>
+                        <div><strong>4+</strong><span>WooCommerce Stores</span></div>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <div class="text">
-                <p>Crafting user experiences with code & creativity, &copy <a
-                        href="https://wa.me/9847236569"><span>Heymanth</span></a></p>
+        <section id="skills" class="section">
+            <div class="wrap">
+                <p class="eyebrow">Skills &amp; Technologies</p>
+                <h2>Tools I work with</h2>
+                <div class="skills">
+                    <div class="skill reveal">
+                        <h3>Frontend Development</h3>
+                        <ul>
+                            <li><i class="ico ti ti-brand-html5" aria-hidden="true"></i>HTML</li>
+                            <li><i class="ico ti ti-brand-css3" aria-hidden="true"></i>CSS</li>
+                            <li><i class="ico ti ti-brand-javascript" aria-hidden="true"></i>JavaScript</li>
+                            <li><i class="ico ti ti-brand-bootstrap" aria-hidden="true"></i>Bootstrap</li>
+                            <li><i class="ico ti ti-brand-tailwind" aria-hidden="true"></i>Tailwind CSS</li>
+                            <li><i class="ico ti ti-devices" aria-hidden="true"></i>Responsive Web Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill reveal">
+                        <h3>CMS & Website Development</h3>
+                        <ul>
+                            <li><i class="ico ti ti-brand-wordpress" aria-hidden="true"></i>WordPress</li>
+                            <li><i class="ico ti ti-layout-board" aria-hidden="true"></i>Elementor</li>
+                            <li><i class="ico ti ti-layout-grid-add" aria-hidden="true"></i>Gutenberg</li>
+                            <li><i class="ico ti ti-forms" aria-hidden="true"></i>Advanced Custom Fields (ACF)</li>
+                        </ul>
+                    </div>
+                    <div class="skill reveal">
+                        <h3>E-commerce</h3>
+                        <ul>
+                            <li><i class="ico ti ti-shopping-cart" aria-hidden="true"></i>WooCommerce</li>
+                            <li><i class="ico ti ti-shopping-bag" aria-hidden="true"></i>Shopify</li>
+                            <li><i class="ico ti ti-package" aria-hidden="true"></i>Product & Content Management</li>
+                            <li><i class="ico ti ti-building-store" aria-hidden="true"></i>E-commerce Website
+                                Development</li>
+                        </ul>
+                    </div>
+                    <div class="skill reveal">
+                        <h3>UI/UX & Design</h3>
+                        <ul>
+                            <li><i class="ico ti ti-brand-figma" aria-hidden="true"></i>Figma</li>
+                            <li><i class="ico ti ti-photo-edit" aria-hidden="true"></i>Adobe Photoshop</li>
+                            <li><i class="ico ti ti-layout-grid" aria-hidden="true"></i>Wireframing</li>
+                            <li><i class="ico ti ti-browser" aria-hidden="true"></i>Landing Page Design</li>
+                            <li><i class="ico ti ti-device-mobile" aria-hidden="true"></i>Mobile-First Design</li>
+                        </ul>
+                    </div>
+                    <div class="skill reveal">
+                        <h3>Other</h3>
+                        <ul>
+                            <li><i class="ico ti ti-devices" aria-hidden="true"></i>Responsive design</li>
+                            <li><i class="ico ti ti-tools" aria-hidden="true"></i>Website maintenance</li>
+                            <li><i class="ico ti ti-file-text" aria-hidden="true"></i>Content management</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
+        </section>
+
+        <section class="section alt">
+            <div class="wrap">
+                <p class="eyebrow">Work Process</p>
+                <h2>How I work</h2>
+                <ol class="steps">
+                    <li class="reveal"><span>01</span>
+                        <h3>Understand Requirements</h3>
+                        <p>Understanding business goals, target audiences, design references and project requirements.
+                        </p>
+                    </li>
+                    <li class="reveal"><span>02</span>
+                        <h3>Design & Develop</h3>
+                        <p>Transforming ideas and design layouts into clean, functional and responsive websites.</p>
+                    </li>
+                    <li class="reveal"><span>03</span>
+                        <h3>Test & Optimize</h3>
+                        <p>Checking responsiveness, functionality, usability, performance and SEO fundamentals.</p>
+                    </li>
+                    <li class="reveal"><span>04</span>
+                        <h3>Launch & Maintain</h3>
+                        <p>Managing deployment, resolving issues and providing ongoing website maintenance and support.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="wrap two">
+                <div class="reveal">
+                    <p class="eyebrow">GET IN TOUCH</p>
+                    <h2>Have a Project in Mind? Let's Talk.</h2>
+                    <p>I'm open to opportunities, collaborations and interesting web development projects. Feel free to
+                        reach out if you'd like to work together or discuss an opportunity.</p>
+                    <ul class="links">
+                        <li><a href="mailto:heymanthkumarsk@gmail.com">heymanthkumarsk@gmail.com</a></li>
+                        <li><a href="tel:+919847236569">+91 9847 236 569</a></li>
+                    </ul>
+                    <ul class="socials big">
+                        <li><a href="https://www.linkedin.com/in/heymanth-kumar" target="_blank" rel="noopener"
+                                aria-label="LinkedIn" title="LinkedIn"><i class="ico ti ti-brand-linkedin"
+                                    aria-hidden="true"></i></a></li>
+                        <!-- <li><a href="https://github.com/your-profile" target="_blank" rel="noopener" aria-label="GitHub"
+                                title="GitHub"><i class="ico ti ti-brand-github" aria-hidden="true"></i></a></li> -->
+                        <!-- <li><a href="https://instagram.com/your-profile" target="_blank" rel="noopener"
+                                aria-label="Instagram" title="Instagram"><i class="ico ti ti-brand-instagram"
+                                    aria-hidden="true"></i></a></li> -->
+                        <!-- <li><a href="https://x.com/your-profile" target="_blank" rel="noopener" aria-label="X (Twitter)"
+                                title="X (Twitter)"><i class="ico ti ti-brand-x" aria-hidden="true"></i></a></li> -->
+                        <!-- <li><a href="https://behance.net/your-profile" target="_blank" rel="noopener"
+                                aria-label="Behance" title="Behance"><i class="ico ti ti-brand-behance"
+                                    aria-hidden="true"></i></a></li> -->
+                        <!-- <li><a href="https://dribbble.com/your-profile" target="_blank" rel="noopener"
+                                aria-label="Dribbble" title="Dribbble"><i class="ico ti ti-brand-dribbble"
+                                    aria-hidden="true"></i></a></li> -->
+                        <li><a href="https://wa.me/919847236569" target="_blank" rel="noopener" aria-label="WhatsApp"
+                                title="WhatsApp"><i class="ico ti ti-brand-whatsapp" aria-hidden="true"></i></a></li>
+                        <li><a href="mailto:heymanthkumarsk@gmail.com" aria-label="Email" title="Email"><i
+                                    class="ico ti ti-mail" aria-hidden="true"></i></a></li>
+                    </ul>
+
+                    <a href="images/resume/Heymanth-Resume.pdf" download class="btn ghost"><i class="ico ti ti-download"
+                            aria-hidden="true"></i> Download Resume</a>
+                </div>
+                <form id="form" class="reveal" autocomplete="on">
+                    <label>Name<input name="name" required autocomplete="name"
+                            placeholder="Enter your full name"></label>
+                    <div class="row"><label>Email<input name="email" type="email" required autocomplete="email"
+                                placeholder="Enter your email address"></label>
+                        <label>Phone<input name="phone" type="tel" autocomplete="tel"
+                                placeholder="+91 XXXXX XXXXX"></label>
+                    </div>
+                    <label>Message<textarea name="message" rows="5"
+                            placeholder="Tell me about your project or opportunity..." required></textarea></label>
+                    <button class="btn primary" type="submit">Send via WhatsApp</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap foot">
+            <div><strong>Heymanth Kumar S K</strong><br><span>Web Designer &amp; WordPress Developer</span></div>
+            <ul class="socials small">
+                <li><a href="https://wa.me/919847236569" target="_blank" rel="noopener" aria-label="WhatsApp"
+                        title="WhatsApp"><i class="ico ti ti-brand-whatsapp" aria-hidden="true"></i></a></li>
+                <li><a href="https://www.linkedin.com/in/heymanth-kumar" target="_blank" rel="noopener"
+                        aria-label="LinkedIn" title="LinkedIn"><i class="ico ti ti-brand-linkedin"
+                            aria-hidden="true"></i></a></li>
+                <!-- <li><a href="https://github.com/your-profile" target="_blank" rel="noopener" aria-label="GitHub"
+                        title="GitHub"><i class="ico ti ti-brand-github" aria-hidden="true"></i></a></li> -->
+                <!-- <li><a href="https://instagram.com/your-profile" target="_blank" rel="noopener" aria-label="Instagram"
+                        title="Instagram"><i class="ico ti ti-brand-instagram" aria-hidden="true"></i></a></li> -->
+                <!-- <li><a href="https://x.com/your-profile" target="_blank" rel="noopener" aria-label="X (Twitter)"
+                        title="X (Twitter)"><i class="ico ti ti-brand-x" aria-hidden="true"></i></a></li> -->
+                <!-- <li><a href="https://behance.net/your-profile" target="_blank" rel="noopener" aria-label="Behance"
+                        title="Behance"><i class="ico ti ti-brand-behance" aria-hidden="true"></i></a></li> -->
+                <!-- <li><a href="https://dribbble.com/your-profile" target="_blank" rel="noopener" aria-label="Dribbble"
+                        title="Dribbble"><i class="ico ti ti-brand-dribbble" aria-hidden="true"></i></a></li> -->
+                <li><a href="mailto:heymanthkumarsk@gmail.com" aria-label="Email" title="Email"><i
+                            class="ico ti ti-mail" aria-hidden="true"></i></a></li>
+            </ul>
+            <p>&copy; <span id="year">2026</span> Heymanth Kumar S K. All rights reserved.</p>
         </div>
     </footer>
 
-    <!-- ----------------------------------------------------------------------------------------------------------------------------------- -->
-
-    <script>
-        //navbar skicky
-        window.onscroll = function () { myFunction() };
-
-        var navbar = document.getElementById("navbar");
-        var sticky = navbar.offsetTop;
-
-        function myFunction() {
-            if (window.pageYOffset >= sticky) {
-                navbar.classList.add("sticky")
-            } else {
-                navbar.classList.remove("sticky");
-            }
-        }
-    </script>
-
-
-
-    <script>
-        // Function to open specific tab content
-        function toggleNav() {
-            const nav = document.querySelector("nav");
-            nav.classList.toggle("active");
-        }
-    </script>
-
-    <script>
-        // Function to open specific tab content
-        function openTab(evt, tabName) {
-            var i, tabcontent, tablinks;
-            tabcontent = document.getElementsByClassName("tabcontent");
-            for (i = 0; i < tabcontent.length; i++) {
-                tabcontent[i].style.display = "none";
-            }
-            tablinks = document.getElementsByClassName("tablinks");
-            for (i = 0; i < tablinks.length; i++) {
-                tablinks[i].className = tablinks[i].className.replace(" active", "");
-            }
-            document.getElementById(tabName).style.display = "block";
-            evt.currentTarget.className += " active";
-        }
-
-        // Get the element with id="defaultOpen" and click on it
-        document.getElementById("defaultOpen").click();
-    </script>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
-        //AOS 
-    </script>
-
-    <script>
-        AOS.init();
-    </script>
-
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
-    <script>var typed = new Typed('#element', {
-            strings: ['Front-End Developer', 'UI/UX Designer', 'Wordpress Developer', 'Web Designer'],
-            typeSpeed: 100,
-            backSpeed: 50,
-            loop: true,
-            smartBackspace: true,
-        });
-        console.log(typed);
-    </script>
-
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
-        integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-        crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-        crossorigin="anonymous"></script>
 
 
 
@@ -531,6 +680,60 @@
 
 
 
+    <!-- ===== CONTACT POPUP ===== -->
+    <div class="modal" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"
+        aria-hidden="true">
+        <div class="modal__backdrop" data-close-modal></div>
+        <div class="modal__panel">
+            <button type="button" class="icon-btn modal__close" data-close-modal aria-label="Close popup">
+                <i class="ti ti-x" aria-hidden="true"></i>
+            </button>
+
+            <p class="eyebrow">Get In Touch</p>
+            <h2 id="modalTitle">Have a project in mind?</h2>
+            <p class="modal__sub">Fill in the details and your message will open in WhatsApp, ready to send.</p>
+
+            <form id="popupForm" autocomplete="on">
+                <label>Name
+                    <input name="name" required autocomplete="name" placeholder="Enter your full name">
+                </label>
+                <div class="row">
+                    <label>Email
+                        <input name="email" type="email" required autocomplete="email"
+                            placeholder="Enter your email address">
+                    </label>
+                    <label>Phone
+                        <input name="phone" type="tel" autocomplete="tel" placeholder="+91 XXXXX XXXXX">
+                    </label>
+                </div>
+                <label>Message
+                    <textarea name="message" rows="4" required
+                        placeholder="Tell me about your project or opportunity..."></textarea>
+                </label>
+                <button class="btn primary" type="submit">Send via WhatsApp</button>
+                <p class="modal__status" id="popupStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+
+
+
+
+    <!-- ===== WHATSAPP CHAT BUTTON ===== -->
+    <a class="wa-float"
+        href="https://wa.me/919847236569?text=Hi%20Heymanth%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk%20about%20a%20project."
+        target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="ti ti-brand-whatsapp" aria-hidden="true"></i>
+        <span class="wa-float__label">Chat with me</span>
+    </a>
+
+
+
+
+    <button id="top-btn" class="icon-btn" aria-label="Back to top"><i class="ico ti ti-arrow-up" aria-hidden="true"></i>
+    </button>
+    <script src="script.js"></script>
 </body>
 
 </html>
+
